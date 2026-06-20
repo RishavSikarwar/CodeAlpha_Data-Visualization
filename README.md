@@ -1,4 +1,4 @@
-# Task 3: Data Visualization — Sales Performance Dashboard
+# Task : Data Visualization — Sales Performance Dashboard
 
 ## Topic
 Transform raw sales data into clear, decision-supporting visuals using
@@ -7,7 +7,7 @@ specific business question, and a combined dashboard tells the full story.
 
 ## Folder Structure
 ```
-task3-data-visualization/
+task-data-visualization/
 ├── generate_dataset.py   -> Creates a realistic synthetic sales dataset
 ├── visualize_data.py     -> Builds all charts + the combined dashboard
 ├── data/
